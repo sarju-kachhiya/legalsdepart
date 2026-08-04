@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B1E2D" />
+      <stop offset="50%" stop-color="#261014" />
+      <stop offset="100%" stop-color="#2F3437" />
+    </linearGradient>
+    
+    <!-- License Gold Accent Gradient -->
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5D061" />
+      <stop offset="100%" stop-color="#E6AF2E" />
+    </linearGradient>
+
+    <!-- Glassmorphism Card Gradient -->
+    <linearGradient id="glassGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.02" />
+    </linearGradient>
+
+    <!-- Soft Glow Filter -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="450" fill="url(#bgGrad)" />
+
+  <!-- Grid Pattern -->
+  <g opacity="0.04">
+    <path d="M 0,50 L 800,50 M 0,100 L 800,100 M 0,150 L 800,150 M 0,200 L 800,200 M 0,250 L 800,250 M 0,300 L 800,300 M 0,350 L 800,350 M 0,400 L 800,400" stroke="#FFFFFF" stroke-width="1" />
+    <path d="M 100,0 L 100,450 M 200,0 L 200,450 M 300,0 L 300,450 M 400,0 L 400,450 M 500,0 L 500,450 M 600,0 L 600,450 M 700,0 L 700,450" stroke="#FFFFFF" stroke-width="1" />
+  </g>
+
+  <!-- Glowing Background Orbs -->
+  <circle cx="220" cy="180" r="120" fill="#8B1E2D" opacity="0.25" filter="url(#glow)" />
+  <circle cx="580" cy="220" r="110" fill="#5B2A6D" opacity="0.15" filter="url(#glow)" />
+
+  <!-- Abstract Waves -->
+  <path d="M-100,330 Q 200,270 450,370 T 900,330 L 900,460 L-100,460 Z" fill="#FFFFFF" fill-opacity="0.01" />
+
+  <!-- Header Text Badge -->
+  <rect x="50" y="45" width="160" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.2" />
+  <text x="130" y="63" fill="#F5D061" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="600" text-anchor="middle" letter-spacing="1">STARTUP COMPLIANCE</text>
+
+  <!-- Glassmorphic Storefront/Licensing Info (Right-Center) -->
+  <rect x="420" y="90" width="310" height="270" rx="20" fill="url(#glassGrad)" stroke="#FFFFFF" stroke-opacity="0.15" stroke-width="1.5" filter="drop-shadow(0 15px 25px rgba(0,0,0,0.3))" />
+
+  <!-- Content of Card -->
+  <text x="455" y="140" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="700">Licensing Registry</text>
+  
+  <text x="455" y="180" fill="#E2DED9" font-family="'Inter', sans-serif" font-size="13" font-weight="600">Local Authority Permits</text>
+  <text x="455" y="198" fill="#DDD9D4" font-family="'Inter', sans-serif" font-size="11">Municipal zoning and operating permits</text>
+
+  <text x="455" y="235" fill="#E2DED9" font-family="'Inter', sans-serif" font-size="13" font-weight="600">Commercial Registration</text>
+  <text x="455" y="253" fill="#DDD9D4" font-family="'Inter', sans-serif" font-size="11">Federal and State tax registrations</text>
+
+  <text x="455" y="290" fill="#E2DED9" font-family="'Inter', sans-serif" font-size="13" font-weight="600">Compliance Audit Pathway</text>
+  <text x="455" y="308" fill="#DDD9D4" font-family="'Inter', sans-serif" font-size="11">Periodic reviews for license renewals</text>
+
+  <!-- Storefront and hanging certificate illustration (Left-Center) -->
+  <g transform="translate(230, 230)">
+    <!-- Storefront outline -->
+    <!-- Roof/Awning -->
+    <path d="M -70,-30 L 70,-30 L 50,-60 L -50,-60 Z" fill="#8B1E2D" stroke="#FFFFFF" stroke-width="2" />
+    <path d="M -70,-30 C -60,-20 -50,-20 -40,-30 C -30,-20 -20,-20 -10,-30 C 0,-20 10,-20 20,-30 C 30,-20 40,-20 50,-30 C 60,-20 70,-20 80,-30" fill="none" stroke="#FFFFFF" stroke-width="2" />
+    
+    <!-- Building base -->
+    <path d="M -60,-25 L -60,60 L 60,60 L 60,-25" fill="none" stroke="#FFFFFF" stroke-width="2" />
+    
+    <!-- Door -->
+    <path d="M -45,60 L -45,15 L -15,15 L -15,60" fill="none" stroke="#FFFFFF" stroke-width="2" />
+
+    <!-- Hanging Certified License Badge -->
+    <g transform="translate(25, 10)">
+      <!-- Hanging line -->
+      <line x1="0" y1="-35" x2="0" y2="-15" stroke="#FFFFFF" stroke-width="1.5" />
+      
+      <!-- Certificate Badge Frame -->
+      <rect x="-22" y="-15" width="44" height="34" rx="4" fill="url(#goldGrad)" stroke="#FFFFFF" stroke-width="1.5" filter="url(#glow)" />
+      
+      <!-- Internal certificate detail -->
+      <rect x="-17" y="-10" width="34" height="24" fill="#FFFFFF" />
+      <!-- Tiny checkmark -->
+      <path d="M -4,2 L -1,5 L 5,-2" fill="none" stroke="#8B1E2D" stroke-width="2" stroke-linecap="round" />
+    </g>
+  </g>
+
+  <!-- Large Title Typography -->
+  <text x="50" y="110" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif" font-size="28" font-weight="800" letter-spacing="-0.5">Business</text>
+  <text x="50" y="145" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif" font-size="28" font-weight="800" letter-spacing="-0.5">Licensing</text>
+  <text x="50" y="175" fill="#DDD9D4" font-family="'Inter', sans-serif" font-size="14" font-weight="400">Permit pathways &amp; commercial registration</text>
+
+  <!-- Logo watermark -->
+  <text x="50" y="405" fill="#FFFFFF" fill-opacity="0.3" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="700" letter-spacing="1">LEGAL'S DEPART</text>
+</svg>

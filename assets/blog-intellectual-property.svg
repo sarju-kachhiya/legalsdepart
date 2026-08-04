@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E2224" />
+      <stop offset="50%" stop-color="#2D1C10" />
+      <stop offset="100%" stop-color="#4E2B0D" />
+    </linearGradient>
+    
+    <!-- Bulb Glow Gradient -->
+    <linearGradient id="bulbGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE259" />
+      <stop offset="100%" stop-color="#FFA751" />
+    </linearGradient>
+
+    <!-- Glassmorphism Card Gradient -->
+    <linearGradient id="glassGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.02" />
+    </linearGradient>
+
+    <!-- Glowing Yellow Filter -->
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="15" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="450" fill="url(#bgGrad)" />
+
+  <!-- Grid Pattern -->
+  <g opacity="0.05">
+    <path d="M 0,50 L 800,50 M 0,100 L 800,100 M 0,150 L 800,150 M 0,200 L 800,200 M 0,250 L 800,250 M 0,300 L 800,300 M 0,350 L 800,350 M 0,400 L 800,400" stroke="#FFFFFF" stroke-width="1" />
+    <path d="M 100,0 L 100,450 M 200,0 L 200,450 M 300,0 L 300,450 M 400,0 L 400,450 M 500,0 L 500,450 M 600,0 L 600,450 M 700,0 L 700,450" stroke="#FFFFFF" stroke-width="1" />
+  </g>
+
+  <!-- Glowing Background Orbs -->
+  <circle cx="560" cy="200" r="140" fill="#FFA751" opacity="0.18" filter="url(#glow)" />
+  <circle cx="200" cy="300" r="100" fill="#5B2A6D" opacity="0.2" filter="url(#glow)" />
+
+  <!-- Abstract Waves -->
+  <path d="M-100,330 Q 200,270 450,370 T 900,330 L 900,460 L-100,460 Z" fill="#FFFFFF" fill-opacity="0.01" />
+
+  <!-- Header Text Badge -->
+  <rect x="50" y="45" width="160" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.2" />
+  <text x="130" y="63" fill="#FFE259" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="600" text-anchor="middle" letter-spacing="1">STARTUP COMPLIANCE</text>
+
+  <!-- Intellectual Property / Patent Document Card (Left-Center) -->
+  <rect x="50" y="210" width="320" height="190" rx="16" fill="url(#glassGrad)" stroke="#FFFFFF" stroke-opacity="0.15" stroke-width="1.5" filter="drop-shadow(0 15px 25px rgba(0,0,0,0.3))" />
+
+  <text x="80" y="250" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="700">Trademark &amp; Patent Subsidy</text>
+  
+  <!-- Patent Checklist -->
+  <path d="M 80,285 L 90,285 M 95,285 L 180,285" stroke="#FFA751" stroke-width="2" stroke-linecap="round" opacity="0.8" />
+  <text x="200" y="289" fill="#E2DED9" font-family="'Inter', sans-serif" font-size="12">Cost Reimbursement</text>
+
+  <path d="M 80,315 L 90,315 M 95,315 L 180,315" stroke="#FFA751" stroke-width="2" stroke-linecap="round" opacity="0.8" />
+  <text x="200" y="319" fill="#E2DED9" font-family="'Inter', sans-serif" font-size="12">Global Patent Filing</text>
+
+  <path d="M 80,345 L 90,345 M 95,345 L 180,345" stroke="#FFA751" stroke-width="2" stroke-linecap="round" opacity="0.8" />
+  <text x="200" y="349" fill="#E2DED9" font-family="'Inter', sans-serif" font-size="12">Fast-track Certificate</text>
+
+  <!-- Glowing Patent Lightbulb Illustration (Right) -->
+  <g transform="translate(560, 210)">
+    <!-- Glow Orb Behind Filament -->
+    <circle cx="0" cy="-40" r="50" fill="#FFE259" opacity="0.3" filter="url(#glow)" />
+    
+    <!-- Bulb Glass Outline -->
+    <path d="M -45,-40 C -45,-85 45,-85 45,-40 C 45,-10 25,10 20,30 L -20,30 C -25,10 -45,-10 -45,-40 Z" fill="none" stroke="url(#bulbGrad)" stroke-width="4" stroke-linecap="round" />
+    
+    <!-- Screw Base -->
+    <rect x="-18" y="30" width="36" height="8" rx="2" fill="#8C8C8C" />
+    <rect x="-15" y="38" width="30" height="8" rx="2" fill="#7C7C7C" />
+    <path d="M -10,46 L 10,46 L 5,52 L -5,52 Z" fill="#4C4C4C" />
+    
+    <!-- Filament/Gears (IP Concept) -->
+    <path d="M -15,-20 L -5,-40 L 5,-40 L 15,-20" fill="none" stroke="#FFE259" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="0" cy="-40" r="10" fill="none" stroke="#FFE259" stroke-width="2.5" />
+    <!-- Rays -->
+    <line x1="0" y1="-100" x2="0" y2="-115" stroke="#FFE259" stroke-width="3" stroke-linecap="round" filter="url(#glow)" />
+    <line x1="-55" y1="-40" x2="-70" y2="-40" stroke="#FFE259" stroke-width="3" stroke-linecap="round" filter="url(#glow)" />
+    <line x1="55" y1="-40" x2="70" y2="-40" stroke="#FFE259" stroke-width="3" stroke-linecap="round" filter="url(#glow)" />
+    <line x1="-42" y1="-82" x2="-52" y2="-92" stroke="#FFE259" stroke-width="3" stroke-linecap="round" filter="url(#glow)" />
+    <line x1="42" y1="-82" x2="52" y2="-92" stroke="#FFE259" stroke-width="3" stroke-linecap="round" filter="url(#glow)" />
+
+    <!-- Registered Symbol ® inside card -->
+    <circle cx="95" cy="-70" r="22" fill="#FFE259" fill-opacity="0.1" stroke="#FFE259" stroke-width="2" />
+    <text x="95" y="-62" fill="#FFE259" font-family="'Plus Jakarta Sans', sans-serif" font-size="22" font-weight="700" text-anchor="middle">®</text>
+  </g>
+
+  <!-- Large Title Typography -->
+  <text x="50" y="110" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif" font-size="28" font-weight="800" letter-spacing="-0.5">Intellectual</text>
+  <text x="50" y="145" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif" font-size="28" font-weight="800" letter-spacing="-0.5">Property</text>
+  <text x="50" y="175" fill="#DDD9D4" font-family="'Inter', sans-serif" font-size="14" font-weight="400">Innovation subsidies &amp; protection</text>
+
+  <!-- Logo watermark -->
+  <text x="600" y="405" fill="#FFFFFF" fill-opacity="0.3" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="700" letter-spacing="1">LEGAL'S DEPART</text>
+</svg>

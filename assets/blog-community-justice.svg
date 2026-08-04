@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#472154" />
+      <stop offset="60%" stop-color="#1F0D27" />
+      <stop offset="100%" stop-color="#8B1E2D" />
+    </linearGradient>
+    
+    <!-- Gold Gradient -->
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5D061" />
+      <stop offset="100%" stop-color="#E6AF2E" />
+    </linearGradient>
+
+    <!-- Glassmorphism Card Gradient -->
+    <linearGradient id="glassGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03" />
+    </linearGradient>
+
+    <!-- Soft Glow Filter -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="10" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="450" fill="url(#bgGrad)" />
+
+  <!-- Grid Pattern -->
+  <g opacity="0.04">
+    <path d="M 0,50 L 800,50 M 0,100 L 800,100 M 0,150 L 800,150 M 0,200 L 800,200 M 0,250 L 800,250 M 0,300 L 800,300 M 0,350 L 800,350 M 0,400 L 800,400" stroke="#FFFFFF" stroke-width="1" />
+    <path d="M 100,0 L 100,450 M 200,0 L 200,450 M 300,0 L 300,450 M 400,0 L 400,450 M 500,0 L 500,450 M 600,0 L 600,450 M 700,0 L 700,450" stroke="#FFFFFF" stroke-width="1" />
+  </g>
+
+  <!-- Glowing Background Orbs -->
+  <circle cx="200" cy="180" r="130" fill="#8B1E2D" opacity="0.2" filter="url(#glow)" />
+  <circle cx="560" cy="220" r="110" fill="#5B2A6D" opacity="0.25" filter="url(#glow)" />
+
+  <!-- Abstract Waves -->
+  <path d="M-100,330 Q 200,270 450,370 T 900,330 L 900,460 L-100,460 Z" fill="#FFFFFF" fill-opacity="0.012" />
+
+  <!-- Header Text Badge -->
+  <rect x="50" y="45" width="120" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.2" />
+  <text x="110" y="63" fill="#E6AF2E" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="600" text-anchor="middle" letter-spacing="1">NGO SUPPORT</text>
+
+  <!-- Glassmorphism Card (Right) -->
+  <rect x="420" y="90" width="310" height="270" rx="20" fill="url(#glassGrad)" stroke="#FFFFFF" stroke-opacity="0.15" stroke-width="1.5" filter="drop-shadow(0 15px 25px rgba(0,0,0,0.3))" />
+
+  <!-- Community Details -->
+  <text x="455" y="140" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="700">Civic Grant Pool</text>
+  
+  <text x="455" y="180" fill="#E2DED9" font-family="'Inter', sans-serif" font-size="13" font-weight="600">Educational Grants</text>
+  <text x="455" y="198" fill="#DDD9D4" font-family="'Inter', sans-serif" font-size="11">Funding community legal literacy workshops</text>
+
+  <text x="455" y="235" fill="#E2DED9" font-family="'Inter', sans-serif" font-size="13" font-weight="600">Advocacy Initiatives</text>
+  <text x="455" y="253" fill="#DDD9D4" font-family="'Inter', sans-serif" font-size="11">Fostering systemic civil reform support</text>
+
+  <text x="455" y="290" fill="#E2DED9" font-family="'Inter', sans-serif" font-size="13" font-weight="600">Local Aid Support</text>
+  <text x="455" y="308" fill="#DDD9D4" font-family="'Inter', sans-serif" font-size="11">Subsidy mechanisms for regional advice boards</text>
+
+  <!-- Community Justice Unity Graphic (Left-Center) -->
+  <g transform="translate(230, 230)">
+    <!-- Central Scales of Justice Badge -->
+    <circle cx="0" cy="0" r="55" fill="none" stroke="url(#goldGrad)" stroke-width="3" stroke-dasharray="5 3" filter="url(#glow)" />
+    
+    <path d="M -25,25 L 25,25 M -15,18 L 15,18 L 10,12 L -10,12 Z" stroke="url(#goldGrad)" stroke-width="2.5" fill="none" />
+    <line x1="0" y1="18" x2="0" y2="-28" stroke="url(#goldGrad)" stroke-width="3" />
+    <path d="M -30,-15 C -15,-20 15,-20 30,-15" stroke="url(#goldGrad)" stroke-width="2.5" fill="none" />
+    <circle cx="0" cy="-30" r="4" fill="url(#goldGrad)" />
+    <!-- Pans -->
+    <path d="M -35,-15 L -42,5 Q -30,12 -18,5 Z" fill="url(#goldGrad)" opacity="0.8" />
+    <path d="M 35,-15 L 28,5 Q 30,12 42,5 Z" fill="url(#goldGrad)" opacity="0.8" />
+
+    <!-- Surrounding Community Nodes (Unified circles) -->
+    <circle cx="-95" cy="0" r="14" fill="#FFFFFF" fill-opacity="0.15" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="1.5" />
+    <circle cx="95" cy="0" r="14" fill="#FFFFFF" fill-opacity="0.15" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="1.5" />
+    <circle cx="0" cy="-90" r="14" fill="#FFFFFF" fill-opacity="0.15" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="1.5" />
+    
+    <!-- Connection lines -->
+    <line x1="-55" y1="0" x2="-81" y2="0" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="2" stroke-dasharray="3 3" />
+    <line x1="55" y1="0" x2="81" y2="0" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="2" stroke-dasharray="3 3" />
+    <line x1="0" y1="-34" x2="0" y2="-76" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="2" stroke-dasharray="3 3" />
+  </g>
+
+  <!-- Large Title Typography -->
+  <text x="50" y="110" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif" font-size="28" font-weight="800" letter-spacing="-0.5">Community</text>
+  <text x="50" y="145" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif" font-size="28" font-weight="800" letter-spacing="-0.5">Justice</text>
+  <text x="50" y="175" fill="#DDD9D4" font-family="'Inter', sans-serif" font-size="14" font-weight="400">Funding initiatives for civic outreach</text>
+
+  <!-- Logo watermark -->
+  <text x="50" y="405" fill="#FFFFFF" fill-opacity="0.3" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="700" letter-spacing="1">LEGAL'S DEPART</text>
+</svg>
