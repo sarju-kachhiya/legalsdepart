@@ -27,7 +27,7 @@
   <!-- ═══════════════ NAVBAR ═══════════════ -->
   <nav class="navbar navbar-expand-lg ld-navbar sticky-top">
     <div class="container">
-      <a class="navbar-brand" href="index.html">
+      <a class="navbar-brand" href="./">
         <img src="assets/logo-dark.png" alt="Legal's Depart Logo">
       </a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
@@ -35,11 +35,11 @@
       </button>
       <div class="collapse navbar-collapse" id="mainNav">
         <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
-          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-          <!-- <li class="nav-item"><a class="nav-link" href="offers.html">Services</a></li> -->
-          <li class="nav-item"><a class="nav-link" href="blogs.html">Blogs</a></li>
-          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="./">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about">About</a></li>
+          <!-- <li class="nav-item"><a class="nav-link" href="offers">Services</a></li> -->
+          <li class="nav-item"><a class="nav-link" href="blogs">Blogs</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact">Contact</a></li>
         </ul>
         <a href="#heroForm" class="btn btn-cta-nav d-none d-lg-inline-block">Check Eligibility</a>
       </div>
@@ -73,37 +73,78 @@
             <h3>Check Your Eligibility</h3>
             <p class="form-subtitle">Fill out the form below to discover available legal aid schemes and compliance
               support programs.</p>
-            <form id="heroForm" class="ld-form" novalidate>
+            <form action="submit.php" method="POST" class="ld-form">
               <div class="row g-3">
                 <div class="col-sm-6">
-                  <label class="form-label" for="heroFirstName">First Name</label>
-                  <input type="text" class="form-control name-input" id="heroFirstName"
+                  <label class="form-label">First Name</label>
+                  <input type="text" class="form-control" name="first_name"
                     placeholder="Enter your first name" required>
                   <div class="invalid-feedback">Please enter a valid first name.</div>
                 </div>
                 <div class="col-sm-6">
-                  <label class="form-label" for="heroLastName">Last Name</label>
-                  <input type="text" class="form-control name-input" id="heroLastName"
+                  <label class="form-label">Last Name</label>
+                  <input type="text" class="form-control" name="last_name"
                     placeholder="Enter your last name" required>
                   <div class="invalid-feedback">Please enter a valid last name.</div>
                 </div>
                 <div class="col-12">
-                  <label class="form-label" for="heroEmail">Email Address</label>
-                  <input type="email" class="form-control" id="heroEmail" placeholder="you@example.com" required>
+                  <label class="form-label">Email Address</label>
+                  <input type="email" class="form-control" name="email" placeholder="you@example.com" required>
                   <div class="invalid-feedback">Please enter a valid email address.</div>
                 </div>
                 <div class="col-12">
                   <label class="form-label">Phone Number</label>
                   <div class="phone-input-group">
-                    <select class="form-select country-select" id="heroCountry" aria-label="Country code"></select>
-                    <input type="tel" class="form-control phone-number" id="heroPhone" placeholder="Your phone number"
+                    <select class="form-select country-select" name="country_code" aria-label="Country code">
+                      <option value="+1">🇺🇸 US (+1)</option>
+                      <option value="+1">🇨🇦 CA (+1)</option>
+                      <option value="+44">🇬🇧 GB (+44)</option>
+                      <option value="+91" selected>🇮🇳 IN (+91)</option>
+                      <option value="+61">🇦🇺 AU (+61)</option>
+                      <option value="+49">🇩🇪 DE (+49)</option>
+                      <option value="+33">🇫🇷 FR (+33)</option>
+                      <option value="+81">🇯🇵 JP (+81)</option>
+                      <option value="+86">🇨🇳 CN (+86)</option>
+                      <option value="+55">🇧🇷 BR (+55)</option>
+                      <option value="+27">🇿🇦 ZA (+27)</option>
+                      <option value="+971">🇦🇪 AE (+971)</option>
+                      <option value="+65">🇸🇬 SG (+65)</option>
+                      <option value="+64">🇳🇿 NZ (+64)</option>
+                      <option value="+39">🇮🇹 IT (+39)</option>
+                      <option value="+34">🇪🇸 ES (+34)</option>
+                      <option value="+52">🇲🇽 MX (+52)</option>
+                      <option value="+82">🇰🇷 KR (+82)</option>
+                      <option value="+31">🇳🇱 NL (+31)</option>
+                      <option value="+46">🇸🇪 SE (+46)</option>
+                      <option value="+47">🇳🇴 NO (+47)</option>
+                      <option value="+41">🇨🇭 CH (+41)</option>
+                      <option value="+48">🇵🇱 PL (+48)</option>
+                      <option value="+7">🇷🇺 RU (+7)</option>
+                      <option value="+90">🇹🇷 TR (+90)</option>
+                      <option value="+966">🇸🇦 SA (+966)</option>
+                      <option value="+234">🇳🇬 NG (+234)</option>
+                      <option value="+254">🇰🇪 KE (+254)</option>
+                      <option value="+63">🇵🇭 PH (+63)</option>
+                      <option value="+60">🇲🇾 MY (+60)</option>
+                      <option value="+66">🇹🇭 TH (+66)</option>
+                      <option value="+62">🇮🇩 ID (+62)</option>
+                      <option value="+92">🇵🇰 PK (+92)</option>
+                      <option value="+880">🇧🇩 BD (+880)</option>
+                      <option value="+94">🇱🇰 LK (+94)</option>
+                      <option value="+353">🇮🇪 IE (+353)</option>
+                      <option value="+43">🇦🇹 AT (+43)</option>
+                      <option value="+32">🇧🇪 BE (+32)</option>
+                      <option value="+351">🇵🇹 PT (+351)</option>
+                      <option value="+45">🇩🇰 DK (+45)</option>
+                    </select>
+                    <input type="tel" class="form-control phone-number" name="phone" placeholder="Your phone number"
                       required>
                   </div>
                   <div class="invalid-feedback">Please enter a valid phone number.</div>
                 </div>
                 <div class="col-12">
-                  <label class="form-label" for="heroCategory">Consultation Category</label>
-                  <select class="form-select" id="heroCategory" required>
+                  <label class="form-label">Consultation Category</label>
+                  <select class="form-select" name="category" required>
                     <option value="">Select a category</option>
                     <option value="individual">Individual Legal Schemes</option>
                     <option value="business">Business Compliance</option>
@@ -231,7 +272,7 @@
               <h5>Understanding Legal Aid Schemes Eligibility</h5>
               <p>Learn how government backed legal assistance programs evaluate qualification criteria and how to
                 prepare your profile.</p>
-              <a href="blogs/understanding-legal-aid.html" class="read-more">Read Article <i
+              <a href="blogs/understanding-legal-aid" class="read-more">Read Article <i
                   class="bi bi-arrow-right"></i></a>
             </div>
           </div>
@@ -246,7 +287,7 @@
               <h5>Essential Compliance Checkpoints for Startups</h5>
               <p>A practical checklist for founders navigating business formation, licensing requirements, and corporate
                 governance.</p>
-              <a href="blogs/startup-compliance-guide.html" class="read-more">Read Article <i
+              <a href="blogs/startup-compliance-guide" class="read-more">Read Article <i
                   class="bi bi-arrow-right"></i></a>
             </div>
           </div>
@@ -261,7 +302,7 @@
               <h5>Strengthening Non Profit Grant Proposals</h5>
               <p>Key strategies to align your organization's mission with government funding priorities and operational
                 guidelines.</p>
-              <a href="blogs/ngo-grant-writing.html" class="read-more">Read Article <i
+              <a href="blogs/ngo-grant-writing" class="read-more">Read Article <i
                   class="bi bi-arrow-right"></i></a>
             </div>
           </div>
@@ -269,7 +310,7 @@
       </div>
 
       <div class="text-center fade-up">
-        <a href="blogs.html" class="btn btn-secondary-ld">View All Articles &amp; Guides <i
+        <a href="blogs" class="btn btn-secondary-ld">View All Articles &amp; Guides <i
             class="bi bi-arrow-right ms-2"></i></a>
       </div>
     </div>
@@ -298,27 +339,27 @@
         <div class="col-lg-4 col-md-6">
           <h6>Company</h6>
           <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About Us</a></li>
-            <li><a href="blogs.html">Blog</a></li>
-            <li><a href="contact.html">Contact</a></li>
+            <li><a href="./">Home</a></li>
+            <li><a href="about">About Us</a></li>
+            <li><a href="blogs">Blog</a></li>
+            <li><a href="contact">Contact</a></li>
           </ul>
         </div>
         <!-- <div class="col-lg-3 col-md-6">
           <h6>Services</h6>
           <ul>
-            <li><a href="offers.html">Legal Aid Schemes</a></li>
-            <li><a href="offers.html">Business Compliance</a></li>
-            <li><a href="offers.html">NGO Grant Navigation</a></li>
-            <li><a href="offers.html">Eligibility Check</a></li>
+            <li><a href="offers">Legal Aid Schemes</a></li>
+            <li><a href="offers">Business Compliance</a></li>
+            <li><a href="offers">NGO Grant Navigation</a></li>
+            <li><a href="offers">Eligibility Check</a></li>
           </ul>
         </div> -->
         <div class="col-lg-4 col-md-6">
           <h6>Legal</h6>
           <ul>
-            <li><a href="privacy.html">Privacy Policy</a></li>
-            <li><a href="terms.html">Terms &amp; Conditions</a></li>
-            <li><a href="contact.html">Support</a></li>
+            <li><a href="privacy">Privacy Policy</a></li>
+            <li><a href="terms">Terms &amp; Conditions</a></li>
+            <li><a href="contact">Support</a></li>
           </ul>
         </div>
       </div>
